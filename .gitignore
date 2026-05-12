@@ -1,0 +1,6 @@
+venv/
+.env
+__pycache__/
+*.json
+*.db
+chroma_db/
