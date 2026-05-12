@@ -8,7 +8,6 @@ from langsmith.wrappers import wrap_openai
 
 load_dotenv()
 
-# ── Token Pricing (as of 2025) ─────────────────────────────────
 PRICING = {
     "gpt-4o-mini": {
         "input": 0.00015 / 1000,   # per token
@@ -183,9 +182,9 @@ if __name__ == "__main__":
     questions = [
         "What is the attention mechanism?",
         "How does multi-head attention work?",
-        # "What results did the transformer achieve?",
-        # "Why did the authors move away from recurrent networks?",
-        # "What is positional encoding?"
+        "What results did the transformer achieve?",
+        "Why did the authors move away from recurrent networks?",
+        "What is positional encoding?"
     ]
 
     print("\nRunning tracked queries...")
